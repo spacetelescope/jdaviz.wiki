@@ -1,6 +1,6 @@
 Welcome to the jdaviz wiki!
 
-# The Neverending Story Points
+## The Neverending Story Points
 
 Jesse's rule-of-thumb:
 
