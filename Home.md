@@ -12,3 +12,11 @@ Jesse's rule-of-thumb:
 | 3 | A day or two |
 | 2 | Half a day |
 | 1 | An hour |
+
+## PRs that are ready for final reviews
+
+https://github.com/spacetelescope/jdaviz/pulls?q=is%3Aopen+is%3Apr+label%3A%22Ready+for+final+review%22
+
+## PRs that need team discussion
+
+https://github.com/spacetelescope/jdaviz/pulls?q=is%3Aopen+is%3Apr+label%3Adiscussion
