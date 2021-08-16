@@ -15,6 +15,8 @@ Jesse's rule-of-thumb:
 
 ## Where to create new tickets
 
+This only applies to STScI developers:
+
 1. Check if it already exists first.
   * 1.1. If yes, comment on the existing issue. Stop here.
   * 1.2. If no, continue to Step 2.
