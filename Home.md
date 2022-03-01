@@ -1,5 +1,9 @@
 Welcome to the jdaviz wiki!
 
+## The MAST branch
+
+The `mast-dev` branch of Jdaviz is a branch of Jdaviz that MAST uses for the web display of Jdaviz.  The `mast-dev` branch is maintained by a member of ASAB.  This branch will be kept in-sync with `main` at regular intervals.  Any new updates to Jdaviz for MAST should still come through the normal workflow of a PR from a user's personal fork, to be reviewed by the team, before merging into `main`.  `mast-dev` would then be subsequently updated.  The operations (ops) environment of MAST will use a tagged release of Jdaviz.
+
 ## The Neverending Story Points
 
 Jesse's rule-of-thumb:
@@ -36,6 +40,12 @@ https://github.com/spacetelescope/jdaviz/pulls?q=is%3Aopen+is%3Apr+label%3A%22Re
 
 https://github.com/spacetelescope/jdaviz/pulls?q=is%3Aopen+is%3Apr+label%3Adiscussion
 
-## The MAST branch
+## Which hole is this?
 
-The `mast-dev` branch of Jdaviz is a branch of Jdaviz that MAST uses for the web display of Jdaviz.  The `mast-dev` branch is maintained by a member of ASAB.  This branch will be kept in-sync with `main` at regular intervals.  Any new updates to Jdaviz for MAST should still come through the normal workflow of a PR from a user's personal fork, to be reviewed by the team, before merging into `main`.  `mast-dev` would then be subsequently updated.  The operations (ops) environment of MAST will use a tagged release of Jdaviz.
+| Type | Description |
+| --- | --- |
+| Rabbit hole | Code-dive maybe one or two upstream packages. Existing solution can be found after a lot of caffeine. |
+| Gopher hole | Oh no, you need to submit a small upstream PR. |
+| Fox hole | Upstream PR is bigger than you like, or you need to submit multiple upstream PRs. |
+| Sink hole | You are venturing into unchartered waters deep in upstream engine code, possibly adding a completely new feature. |
+| Black hole | This is just not possible without divine intervention. |
