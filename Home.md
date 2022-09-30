@@ -48,4 +48,5 @@ https://github.com/spacetelescope/jdaviz/pulls?q=is%3Aopen+is%3Apr+label%3Adiscu
 | Gopher hole | Oh no, you need to submit a small upstream PR. |
 | Fox hole | Upstream PR is bigger than you like, or you need to submit multiple upstream PRs. |
 | Sink hole | You are venturing into unchartered waters deep in upstream engine code, possibly adding a completely new feature. |
+| Bermuda hole | Cannot be fixed without flying/relocating a dev to choice destination. |
 | Black hole | This is just not possible without divine intervention. |
