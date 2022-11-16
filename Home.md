@@ -1,4 +1,8 @@
-Welcome to the jdaviz wiki!
+Welcome to the Jdaviz wiki!
+
+## Reviews
+
+*"This is so much nicer than DS9!"* ⭐⭐⭐⭐⭐ -- Dan W.
 
 ## The MAST branch
 
