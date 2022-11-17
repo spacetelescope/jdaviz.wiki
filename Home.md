@@ -4,6 +4,8 @@ Welcome to the Jdaviz wiki!
 
 *"This is so much nicer than DS9!"* ⭐⭐⭐⭐⭐ -- Dan W.
 
+*"Why?????"* -- Jonathan A. (on discovering Cubeviz can play Baby Shark GIF)
+
 ## The MAST branch
 
 The `mast-dev` branch of Jdaviz is a branch of Jdaviz that MAST uses for the web display of Jdaviz.  The `mast-dev` branch is maintained by a member of ASAB.  This branch will be kept in-sync with `main` at regular intervals.  Any new updates to Jdaviz for MAST should still come through the normal workflow of a PR from a user's personal fork, to be reviewed by the team, before merging into `main`.  `mast-dev` would then be subsequently updated.  The operations (ops) environment of MAST will use a tagged release of Jdaviz.
