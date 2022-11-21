@@ -2,6 +2,8 @@ Welcome to the Jdaviz wiki!
 
 ## Reviews
 
+*"Wow!"* -- Several MUG members upon seeing Jdaviz working in MAST 
+
 *"This is so much nicer than DS9!"* ⭐⭐⭐⭐⭐ -- Dan W.
 
 *"Why?????"* -- Jonathan A. (on discovering Cubeviz can play Baby Shark GIF)
