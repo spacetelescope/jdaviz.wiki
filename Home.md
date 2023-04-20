@@ -2,6 +2,10 @@ Welcome to the Jdaviz wiki!
 
 ## Reviews
 
+* "This is going to be so useful for my work that I'm almost sick to my stomach." -- Anonymous
+
+* "This hour [learning about Jdaviz] just saved me 30 hours of futzing with Python, this is great." -- Anonymous
+
 *"Wow!"* -- Several MUG members upon seeing Jdaviz working in MAST 
 
 *"This is so much nicer than DS9!"* ⭐⭐⭐⭐⭐ -- Dan W.
