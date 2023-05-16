@@ -2,6 +2,8 @@ Welcome to the Jdaviz wiki!
 
 ## Reviews
 
+*"Wait, how many people actively develop this tool?"* -- A graduate student
+
 *"I can't believe this exists, and I can't believe I didn't know about this. You've got to tell everyone."* -- A graduate student
 
 *"This is going to be so useful for my work that I'm almost sick to my stomach."* -- Anonymous
