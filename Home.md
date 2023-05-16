@@ -2,6 +2,8 @@ Welcome to the Jdaviz wiki!
 
 ## Reviews
 
+*"I can't believe this exists, and I can't believe I didn't know about this. You've got to tell everyone."* -- A graduate student
+
 *"This is going to be so useful for my work that I'm almost sick to my stomach."* -- Anonymous
 
 *"This hour [learning about Jdaviz] just saved me 30 hours of futzing with Python, this is great."* -- Anonymous
