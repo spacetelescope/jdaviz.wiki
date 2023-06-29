@@ -2,6 +2,8 @@ Welcome to the Jdaviz wiki!
 
 ## Reviews
 
+*"This is like DS9, but better."* -- A graduate student
+
 *"Wait, how many people actively develop this tool?"* -- A graduate student
 
 *"I can't believe this exists, and I can't believe I didn't know about this. You've got to tell everyone."* -- A graduate student
