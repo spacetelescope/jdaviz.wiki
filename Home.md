@@ -2,6 +2,8 @@ Welcome to the Jdaviz wiki!
 
 ## Reviews
 
+*"Seems to work well once I read the docs."* -- Kyle
+
 *"This is like DS9, but better."* -- A graduate student
 
 *"Wait, how many people actively develop this tool?"* -- A graduate student
