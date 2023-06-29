@@ -2,7 +2,7 @@ Welcome to the Jdaviz wiki!
 
 ## Reviews
 
-*"Seems to work well once I read the docs."* -- Kyle
+*"Seems to work well once I read the docs."* -- Kyle C.
 
 *"This is like DS9, but better."* -- A graduate student
 
