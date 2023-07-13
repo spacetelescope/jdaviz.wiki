@@ -20,6 +20,8 @@ Welcome to the Jdaviz wiki!
 
 *"Why?????"* -- Jonathan A. (on discovering Cubeviz can play Baby Shark GIF)
 
+*"Got it to work — was exactly what we needed!" -- Anonymous
+
 ## The Neverending Story Points
 
 Jesse's rule-of-thumb:
