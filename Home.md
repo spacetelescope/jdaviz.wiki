@@ -30,7 +30,7 @@ Jesse's rule-of-thumb:
 | --- | --- |
 | 13 | Full sprint |
 | 8 | A bit more than half a sprint |
-| 5 | A few days |
+| 5 | A few days (if not cursed) |
 | 3 | A day or two |
 | 2 | Half a day |
 | 1 | An hour |
